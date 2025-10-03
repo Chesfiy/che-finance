@@ -18,7 +18,7 @@ function NavItems() {
                 <li key={href}>
                     <Link href={href}
                           className={`hover:text-yellow-500 transition-colors ${
-                              isActive(href)?'text-grey-100':''
+                              isActive(href)?'text-gray-100':''
                           }`}>
                         {label}
                     </Link>
